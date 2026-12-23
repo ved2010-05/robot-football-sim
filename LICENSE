@@ -19,11 +19,15 @@ subject to the following conditions:
 
 2. NO AI TRAINING, BY ANYONE.
    No person or entity may use the Software, in whole or in part, modified or
-   not, as data to train, pretrain, fine-tune, distill, evaluate or benchmark
-   any machine learning or artificial intelligence model, or include it in a
-   dataset meant for those purposes. This is also an express, machine-readable
+   not, as data to train, pretrain, fine-tune or distill any machine learning or
+   artificial intelligence model, or include it in a dataset meant for those
+   purposes. This is also an express, machine-readable
    reservation of rights against text and data mining, including under
    Article 4(3) of EU Directive 2019/790.
+
+   Running the Software as a simulator or game is allowed. This includes using
+   it to play against, test, evaluate, compare or benchmark AI or control
+   programs, including your own. The training ban above still applies.
 
 3. EXCLUDED PARTIES.
    No license, permission or right of any kind is granted to an Excluded Party,

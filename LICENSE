@@ -27,7 +27,13 @@ subject to the following conditions:
 
    Running the Software as a simulator or game is allowed. This includes using
    it to play against, test, evaluate, compare or benchmark AI or control
-   programs, including your own. The training ban above still applies.
+   programs, including your own. It also includes training a robot control or
+   game-playing AI by having it practice in the simulator.
+
+   No one may use the Software, its code, or anything it outputs to train a
+   large language model (LLM) or any other general-purpose or generative AI
+   model. Apart from the simulator practice allowed above, the training ban at
+   the start of this section still applies in full.
 
 3. EXCLUDED PARTIES.
    No license, permission or right of any kind is granted to an Excluded Party,

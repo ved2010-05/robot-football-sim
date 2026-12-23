@@ -140,4 +140,4 @@ python -m tools.evaluate --report mine,mine_off
 
 ## Licence
 
-[MITNC-1.0](https://mitnoclaude.org/) (MIT + No Claude), see [LICENSE](LICENSE). Provided as is, with no warranty.
+No AI Companies, No AI Training License 1.0 (based on MIT), see [LICENSE](LICENSE). Provided as is, with no warranty.

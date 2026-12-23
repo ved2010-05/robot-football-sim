@@ -140,4 +140,4 @@ python -m tools.evaluate --report mine,mine_off
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE). Provided as is, with no warranty.
+[MITNC-1.0](https://mitnoclaude.org/) (MIT + No Claude), see [LICENSE](LICENSE). Provided as is, with no warranty.
